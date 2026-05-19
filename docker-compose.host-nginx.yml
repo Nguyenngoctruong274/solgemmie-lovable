@@ -1,0 +1,7 @@
+# Use with system nginx on the VPS (proxy to 127.0.0.1:8088).
+# Usage: docker compose -f docker-compose.yml -f docker-compose.host-nginx.yml up --build -d
+
+services:
+  solgemmie-web:
+    ports: !reset
+      - "127.0.0.1:8088:80"
