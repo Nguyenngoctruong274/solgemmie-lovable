@@ -1,0 +1,8 @@
+services:
+  solgemmie-web:
+    build:
+      context: .
+    image: solgemmie-web:latest
+    ports:
+      - "8088:80"
+    restart: unless-stopped
